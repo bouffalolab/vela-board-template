@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- .repo/local_manifests/acme.xml: try a customer board on an SDK checkout -->
+<manifest>
+  <remote name="acme" fetch="ssh://git@git.example.com/acme/" />
+  <project name="vela-boards" path="vendor/acme" remote="acme" revision="main" />
+</manifest>

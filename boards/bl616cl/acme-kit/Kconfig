@@ -1,0 +1,10 @@
+#
+# For a description of the syntax of this configuration file,
+# see the file kconfig-language.txt in the NuttX tools repository.
+#
+
+config ARCH_BOARD_ACME_KIT
+	def_bool y
+	---help---
+		Board identity, defined only while this board is selected. Apps
+		that need this board's wiring depend on it.

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Customer manifest repository: default.xml -->
+<manifest>
+  <!-- BL Vela SDK, imported and locked; replace the whole file to upgrade. -->
+  <include name="sdk/bl-vela-sdk-linux.lock.xml" />
+  <!-- Customer board repository. -->
+  <include name="acme.xml" />
+</manifest>

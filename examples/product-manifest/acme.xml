@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Customer manifest repository: acme.xml (also usable as .repo/local_manifests/acme.xml).
+     Replace acme, the fetch prefix, path, revision and upstream with your own values. -->
+<manifest>
+  <remote name="acme" fetch="ssh://git@git.example.com/acme/" />
+  <!-- Release: full SHA plus the tag it carries. Development: revision="main". -->
+  <project name="vela-boards" path="vendor/acme" remote="acme"
+           revision="0123456789abcdef0123456789abcdef01234567"
+           upstream="refs/tags/acme-board-v1.0.0" />
+  <!-- Optional: an SDK repository on the customer's fork. revision is the fork SHA,
+       upstream a ref that carries it, base-rev the SHA of this repository in the lock
+       file; repo stops with "base-revision mismatch" after the lock file moves on.
+  <extend-project name="vela-nuttx" remote="acme"
+                  revision="fedcba9876543210fedcba9876543210fedcba98"
+                  upstream="refs/heads/acme-main"
+                  base-rev="caae4505533c46ddf54008b9b697bd058d6037b9" />
+  -->
+</manifest>
